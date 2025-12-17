@@ -1,0 +1,11 @@
+nav {
+  padding: 1rem;
+  background: #efefef;
+}
+
+nav a {
+  margin-right: 1rem;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}

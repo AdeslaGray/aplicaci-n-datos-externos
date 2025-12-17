@@ -1,0 +1,22 @@
+<a routerLink="/">← Volver</a>
+
+<div *ngIf="loading">Cargando...</div>
+
+<div *ngIf="!loading && data">
+  <h1>{{ data.name | titlecase }}</h1>
+  <img [src]="data.sprites?.front_default" alt="{{ data.name }}" />
+
+  <h3>Stats</h3>
+  <ul>
+    <li *ngFor="let s of data.stats">
+      {{ s.stat.name | titlecase }}: {{ s.base_stat }}
+    </li>
+  </ul>
+
+  <h3>Tipos</h3>
+  <ul>
+    <li *ngFor="let t of data.types">
+      {{ t.type.name | titlecase }}
+    </li>
+  </ul>
+</div>

@@ -1,0 +1,9 @@
+<h1>Pokémon</h1>
+<div *ngIf="loading">Cargando...</div>
+
+<div class="grid" *ngIf="!loading">
+  <a *ngFor="let p of pokemons" [routerLink]="['/pokemon', p.name]" class="card">
+    <img [src]="p.sprites?.front_default" alt="{{ p.name }}" />
+    <span>{{ p.name | titlecase }}</span>
+  </a>
+</div>
